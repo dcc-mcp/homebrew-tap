@@ -1,9 +1,9 @@
 class Dccmcp < Formula
   desc "DCCMCP command-line control plane for DCC discovery and MCP calls"
   homepage "https://github.com/dcc-mcp/dcc-mcp-cli"
-  url "https://github.com/dcc-mcp/dcc-mcp-cli/releases/download/v0.21.3/dccmcp-macos-universal2"
-  sha256 "523e592ce2cf0e6a8364b71ea3cd7260b28ffa2ef419c05d4f026877567ec97e"
-  version "0.21.3"
+  url "https://github.com/dcc-mcp/dcc-mcp-cli/releases/download/v0.23.0/dccmcp-macos-universal2"
+  sha256 "2043d44b84258ed7e2e65cc87ca50de81752f21eb58b9e98e5561ea7debbe541"
+  version "0.23.0"
   license "MIT"
 
   def install
