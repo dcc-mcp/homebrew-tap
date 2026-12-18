@@ -20,7 +20,9 @@ jobs:
           persist-credentials: false
 
       - name: Tap local checkout
-        run: brew tap dcc-mcp/tap "$(pwd)"
+        run: |
+          brew tap dcc-mcp/tap "$(pwd)"
+          brew trust dcc-mcp/tap
 
       - name: Audit formula
         run: brew audit --strict --online dcc-mcp/tap/dccmcp
