@@ -16,12 +16,17 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Tap local checkout
         run: brew tap dcc-mcp/tap "$(pwd)"
 
       - name: Audit formula
         run: brew audit --strict --online dcc-mcp/tap/dccmcp
+
+      - name: Install formula
+        run: brew install dcc-mcp/tap/dccmcp
 
       - name: Test formula
         run: brew test dcc-mcp/tap/dccmcp

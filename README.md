@@ -22,7 +22,7 @@ release asset published by [`dcc-mcp-cli`](https://github.com/dcc-mcp/dcc-mcp-cl
 Run the checks locally with Homebrew installed:
 
 ```bash
-brew audit --strict dcc-mcp/tap/dccmcp
+brew audit --strict --online dcc-mcp/tap/dccmcp
 brew test dcc-mcp/tap/dccmcp
 ```
 
