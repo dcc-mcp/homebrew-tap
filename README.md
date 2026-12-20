@@ -23,6 +23,7 @@ Run the checks locally with Homebrew installed:
 
 ```bash
 brew audit --strict --online dcc-mcp/tap/dccmcp
+brew install dcc-mcp/tap/dccmcp
 brew test dcc-mcp/tap/dccmcp
 ```
 
